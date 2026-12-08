@@ -1,6 +1,6 @@
 [project]
 name = "tiny-fssutf-unicode-predicate"
-version = "0.1.0"
+version = "0.1.1"
 description = "Checks a byte sequence for valid UTF-8 and locates the first offending byte."
 requires-python = ">=3.10"
 dependencies = []
